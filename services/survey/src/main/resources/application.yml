@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: survey-service
+  data:
+    mongodb:
+      uri: mongodb://root:password@localhost:27017/approve_me?authSource=admin
+      database: approve_me
+
+logging:
+  level:
+    org.springframework.data.mongodb.core: DEBUG
